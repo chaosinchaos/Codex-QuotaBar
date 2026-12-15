@@ -1,0 +1,3 @@
+#!/bin/sh
+printf '%s' 'private-credential-placeholder' >&2
+exit 7

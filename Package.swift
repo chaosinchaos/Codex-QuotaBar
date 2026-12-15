@@ -12,7 +12,8 @@ let package = Package(
             name: "CodexQuotaBar",
             path: "Xcode/CodexQuotaBar",
             exclude: ["CodexQuotaBar-Info.plist", "AppIcon.icns", "AppIcon-80-white.png"],
-            sources: ["AppDelegate.swift", "FullResetSupport.swift"]
+            sources: ["AppDelegate.swift", "FullResetSupport.swift", "AntigravitySupport.swift", "QuotaBarStatusLabel.swift"],
+            resources: [.copy("ProviderIcons")]
         )
     ],
     swiftLanguageModes: [.v5]
